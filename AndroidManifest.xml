@@ -21,7 +21,7 @@
     <uses-sdk
         android:minSdkVersion="27" />
 
-    <permission android:name="lineageos.permission.MANAGE_REMOTE_PREFERENCES"
+    <permission android:name="linkos.permission.MANAGE_REMOTE_PREFERENCES"
                 android:protectionLevel="signature|privileged" />
 
     <protected-broadcast android:name="lineageos.intent.action.UPDATE_PREFERENCE" />

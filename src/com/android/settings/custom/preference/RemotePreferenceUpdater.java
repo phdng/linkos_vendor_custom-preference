@@ -122,6 +122,6 @@ public class RemotePreferenceUpdater extends BroadcastReceiver {
         if (DEBUG) Log.d(TAG, "notifyChanged: key=" + key +
                    " target=" + Objects.toString(getTargetIntent(context, key)));
         context.sendBroadcastAsUser(getTargetIntent(context, key),
-                UserHandle.CURRENT, "lineageos.permission.MANAGE_REMOTE_PREFERENCES");
+                UserHandle.CURRENT, "linkos.permission.MANAGE_REMOTE_PREFERENCES");
     }
 }

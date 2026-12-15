@@ -99,7 +99,7 @@ public class RemotePreferenceManager {
                         mHandler = new Handler(mThread.getLooper());
                         mContext.registerReceiver(mListener,
                                 new IntentFilter(ACTION_REFRESH_PREFERENCE),
-                                "lineageos.permission.MANAGE_REMOTE_PREFERENCES", mHandler);
+                                "linkos.permission.MANAGE_REMOTE_PREFERENCES", mHandler);
                     }
                 }
                 cbs.add(pref);
@@ -130,7 +130,7 @@ public class RemotePreferenceManager {
                 return;
             }
             mContext.sendOrderedBroadcastAsUser(i, UserHandle.CURRENT,
-                    "lineageos.permission.MANAGE_REMOTE_PREFERENCES",
+                    "linkos.permission.MANAGE_REMOTE_PREFERENCES",
                     mListener, mHandler, Activity.RESULT_OK, null, null);
         }
     }
